@@ -1,0 +1,22 @@
+{
+  "frameworks": ["hipaa", "soc2"],
+  "evidence": [
+    {"control": "access-review", "date": "2026-11-15", "owner": "identity-team", "location": "GRC-101"},
+    {"control": "admin-access", "date": "2026-11-15", "owner": "identity-team", "location": "GRC-102"},
+    {"control": "backup-restore", "date": "2026-02-10", "owner": "infra-team", "location": "GRC-110"},
+    {"control": "change-control", "date": "2026-12-01", "owner": "platform-team", "location": "GRC-115"},
+    {"control": "encryption-at-rest", "date": "2026-06-01", "owner": "infra-team", "location": "GRC-120"},
+    {"control": "encryption-in-transit", "date": "2026-06-01", "owner": "network-team", "location": "GRC-121"},
+    {"control": "incident-response", "date": "2026-05-20", "owner": "security-team", "location": "GRC-130"},
+    {"control": "log-review", "date": "2026-12-20", "owner": "security-team", "location": "GRC-140"},
+    {"control": "logging", "date": "2026-10-01", "owner": "security-team", "location": "GRC-141"},
+    {"control": "mfa", "date": "2026-09-01", "owner": "identity-team", "location": "GRC-150"},
+    {"control": "network-boundary", "date": "2026-09-01", "owner": "network-team", "location": "GRC-155"},
+    {"control": "offboarding", "date": "2026-11-20", "owner": "", "location": "GRC-160"},
+    {"control": "patching", "date": "2026-12-15", "owner": "infra-team", "location": "GRC-170"},
+    {"control": "risk-assessment", "date": "2026-04-01", "owner": "security-team", "location": "GRC-180"},
+    {"control": "secure-configuration", "date": "2026-11-01", "owner": "infra-team", "location": "GRC-185"},
+    {"control": "training", "date": "2026-08-01", "owner": "people-team", "location": "GRC-190"},
+    {"control": "vulnerability-scan", "date": "2026-12-10", "owner": "security-team", "location": "GRC-195"}
+  ]
+}
