@@ -58,16 +58,9 @@ mfa: Sign-in needs more than a password
 
 ![Workflow from tools that produce evidence, through a register and a map, to the frameworks](docs/architecture.svg)
 
-```mermaid
-flowchart LR
-    A[One real activity<br/>such as an access review] --> E[One piece of evidence<br/>date, owner, location]
-    E --> N[NIST SP 800-53]
-    E --> I[ISO/IEC 27001]
-    E --> S[SOC 2]
-    E --> H[HIPAA]
-    E --> P[PCI DSS]
-    N --> F[FedRAMP]
-```
+Open and edit in draw.io: [architecture](https://app.diagrams.net/#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fshankarajan%2Fcompliance-evidence-map%2Fmain%2Fdocs%2Farchitecture.drawio) · [workflow](https://app.diagrams.net/#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fshankarajan%2Fcompliance-evidence-map%2Fmain%2Fdocs%2Fworkflow.drawio)
+
+![One piece of evidence, reused, as a flowchart](docs/workflow.svg)
 
 ## The map
 
@@ -155,7 +148,7 @@ compliance-evidence-map/
 │   └── __main__.py     the command line
 ├── examples/hospital-portal.json   a fictional register
 ├── tests/test_evidence.py
-├── docs/architecture.svg
+├── docs/               diagrams, as images and editable draw.io files
 └── LICENSE
 ```
 
